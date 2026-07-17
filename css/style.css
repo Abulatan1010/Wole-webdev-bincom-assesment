@@ -1,0 +1,397 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body{
+    padding: 30px;
+    background: #111;
+}
+
+#wrapper{
+    padding: 40px;
+    background: #fff;
+    border-radius: 30px;
+}
+/* Nav */
+.nav-bar{
+    position: sticky;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 40px;
+    background: #eee;
+    border-radius: 20px;
+    padding: 25px 10%;
+   animation: Slidefromleft  1s ease;
+
+}
+@keyframes Slidefromleft{
+    from{
+        opacity: 0;
+        transform: translateX(-85px);
+
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+#logo{
+    font-size: 550;
+    font-weight: bold;
+    color: saddlebrown;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+     list-style: none;
+
+    
+}
+
+.nav-links li a{
+    text-decoration: none;
+   
+    color: #111;
+    cursor: pointer;
+
+
+}
+
+
+.nav-links li a:hover{
+   color: saddlebrown;
+   cursor: pointer;
+}
+
+
+.nav .porfolio {
+    
+    font-weight: bold;
+    text-decoration: none;
+
+}
+
+.porfolio a{
+    text-decoration: none;
+    color: saddlebrown;
+
+}
+
+#menu-toggle{
+    display: none;
+}
+
+/* hero */
+
+.hero{
+    padding: 80px 20%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+
+}
+.hero-content{
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #333;
+    font-weight: bold;
+    animation: Slidefromleft 1s ease;
+}
+
+.hero-content h2{
+    color: saddlebrown;
+    background: #111;
+    padding: 10px 15px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 20px 10px rgba(0, 0,0, 1.1);
+    margin-bottom: 30px;
+}
+.hero-image img{
+    width: 450px;
+    border-radius: 50px;
+    box-shadow: 20px 10px rgba(0, 0,0, 0.5);
+    animation: Slidefromright 1s ease;
+
+}
+
+@keyframes Slidefromright{
+    from{
+        opacity: 0;
+        transform: translateX(85px);
+
+
+    }
+     to{
+        opacity: 1;
+        transform: translateX(0px);
+     }
+}
+
+
+
+
+
+/* About */
+
+.about{
+     background: #eee;
+    padding: 80px 10px;
+    animation: SlideUp 1s ease;
+      border-radius: 50px;
+    
+
+}
+
+@keyframes SlideUp{
+    from{
+        opacity: 0;
+        transform: translateY(85px);
+
+    }
+    to{
+       opacity: 1;
+       transform: translateY(0px)
+    }
+}
+
+.about h2{
+    text-align: center;
+    margin-bottom: 40px;
+    color: saddlebrown;
+
+}
+
+
+.about-grid{
+    background: #fff;
+    padding: 80px 20px;
+    text-align: center;
+    display: flex;
+    border-radius: 20px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.about-wole-card{
+    background: #fff;
+    border-radius: 10px;
+}
+.about-wole-card h3 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.about-wole-card h4{
+      margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.about-wole-card img{
+    width: 150px;
+    max-width: fit-content;
+}
+
+
+/* Projects */
+
+.project{
+    color: saddlebrown;
+  text-align: center;
+  animation: SlideUp 1s ease;
+  margin-bottom: 40px;
+
+}
+.project h2{
+    margin-top: 40px;
+     margin-bottom: 40px;
+}
+.project-card h3{
+    color: #fff;
+     margin-bottom: 40px;
+     margin-top: 40px;
+
+}
+.project-card{
+    border:solid 1px #eee;
+    padding: 10px;
+    border-radius: 50px;
+    background: #111;
+}
+
+.project-card img{
+    width: 150px;
+    max-width: fit-content;
+}
+
+.project-card .Live-demo {
+    background: #fff;
+   font-weight: bolder;
+    cursor: pointer;
+   border-radius: 50px;
+ padding: 15px 20px;
+    margin-bottom: 20px;
+    
+   
+
+}
+
+.project-card a .Live-demo {
+text-decoration: none;
+
+color: #111;
+}
+
+
+
+
+.project-card .Live-demo:hover{
+text-decoration: none;
+color: #fff;
+background: red;
+cursor: pointer;
+}
+
+footer{
+    background: #eee;
+    border-radius: 20px;
+    padding: 80px 10%;
+    color: #111;
+    animation: Slidefromleft 1s ease;
+    align-items: center;
+   
+}
+
+.footer-container{
+ display: flex;
+  justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+.footer h3{
+    color: saddlebrown;
+    margin-bottom: 20px;
+}
+.footer-quicks-links a {
+  display: block;
+  cursor: pointer;
+  justify-content: space-between;
+  gap: 20px;
+  text-decoration: none;
+   color: #111;
+
+}
+
+
+
+
+
+.footer-quicks-links a:hover{
+  color: #fff;
+  cursor: pointer;
+ 
+}
+
+.footer-info h3{
+    
+    gap: 20px;
+}
+
+.footer-main-policy{
+ text-align: center;
+  margin-top: 40px;
+}
+
+@media(max-width: 750px){
+ 
+
+    .nav-links{
+        position: absolute;
+        padding: 40px;
+          width: 100%;
+        display: none;
+        
+        left: 0%;
+        flex-direction: column;
+        top: 70%;
+        background: #111;
+        opacity: 0.9;
+        cursor: pointer;
+        
+      
+
+    }
+
+    .nav-links li  a{
+    color: #fff;
+  padding: 40px ;
+  gap: 30px;
+}
+    .nav-links.active{
+       
+        display: block;
+        justify-content: space-between;
+       
+    }
+
+    #menu-toggle{
+         color: #fff;
+        display: block;
+        font-size: 24px;
+    }
+
+       .hero{
+        display: block;
+        justify-content: space-between;
+        gap: 30px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero .hero-content{
+         margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    .hero img{
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 180px;
+        max-width: fit-content;
+    }
+
+    .about .about-grid{
+        display: block;
+        justify-content: space-between;
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .about .about-wole-card{
+        margin-bottom: 20px;
+    }
+
+    .about-wole-card img{
+        margin-bottom: 20px;
+    }
+
+    .footer-container{
+        display: block;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .footer h3{
+    color: saddlebrown;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+}
